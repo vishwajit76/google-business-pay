@@ -65,11 +65,11 @@ function onBuyClicked() {
   };
 
   const options = {
-    requestShipping: true,
-    requestPayerName: true,
-    requestPayerPhone: true,
-    requestPayerEmail: true,
-    shippingType: 'shipping',
+    // requestShipping: true,
+    // requestPayerName: true,
+    // requestPayerPhone: true,
+    // requestPayerEmail: true,
+    // shippingType: 'shipping',
   };
 
   let request = null;
